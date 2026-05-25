@@ -1,0 +1,17 @@
+﻿Console.OutputEncoding = System.Text.Encoding.UTF8;
+string s1 = "біологія алгебра історія географія геометрія";
+
+// получили массив слов
+string[] a;
+a = s1.Split(' ');
+
+// переставили элементы массива
+// в обратном порядке
+Array.Reverse(a);
+
+// объединили элементы массива в строку
+// разделитель пробел
+string s2 = string.Join(" ", a);
+
+Console.WriteLine(s2);
+Console.ReadKey();
